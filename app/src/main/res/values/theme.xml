@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MagicPrompt</string>
+    <color name="back">#E9EEF5</color>
+    <color name="blue">#2A7FFF</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/back</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
